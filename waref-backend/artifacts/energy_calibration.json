@@ -1,0 +1,46 @@
+{
+  "methods": [
+    {
+      "site_group": "jpl",
+      "method": "current_x_208V",
+      "sessions": 24908,
+      "kwh": 359493.8
+    },
+    {
+      "site_group": "caltech",
+      "method": "current_x_208V",
+      "sessions": 4796,
+      "kwh": 63.8
+    },
+    {
+      "site_group": "caltech",
+      "method": "counter",
+      "sessions": 51884,
+      "kwh": 509716.8
+    },
+    {
+      "site_group": "jpl",
+      "method": "counter",
+      "sessions": 2815,
+      "kwh": 39755.3
+    },
+    {
+      "site_group": "office_01",
+      "method": "current_x_208V",
+      "sessions": 23,
+      "kwh": 0.0
+    },
+    {
+      "site_group": "office_01",
+      "method": "counter",
+      "sessions": 1451,
+      "kwh": 21675.8
+    }
+  ],
+  "integrated_over_counter_ratio": {
+    "office_01": 1.0024,
+    "caltech": 0.9338,
+    "jpl": 1.023
+  },
+  "note": "ratio = (current x 208 V integrated) / (energy counter) on sessions that have both; close to 1.0 validates the fallback used for sessions without an energy column."
+}

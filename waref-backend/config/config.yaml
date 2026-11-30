@@ -1,0 +1,86 @@
+# WAREF — Weather-Aware Regional EV Forecasting
+project: WAREF
+seed: 42
+
+paths:
+  acn_root: "../ext/acn/time series data"   # folder that contains caltech/, jpl/, office_01/
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  weather_cache: data/raw/weather
+  artifacts: artifacts
+
+spark:
+  master: "local[*]"
+  driver_memory: "5g"
+  shuffle_partitions: 8
+  arrow: false               # set true on Java 17 for faster pandas<->Spark transfer
+  timezone: "UTC"            # everything is stored in UTC; local features use local_tz
+
+local_tz: "America/Los_Angeles"
+
+# Three regions. Office_01's exact location is not published by ACN; Mountain View, CA is an assumption.
+regions:
+  caltech:
+    site_group: caltech
+    label: "Caltech (Pasadena, CA)"
+    lat: 34.1377
+    lon: -118.1253
+    # Paid charging started at Caltech on 2018-11-01 (visible ~40% drop in sessions) -> main window starts after it.
+    main_start: "2018-11-01"
+  jpl:
+    site_group: jpl
+    label: "JPL (La Canada Flintridge, CA)"
+    lat: 34.2013
+    lon: -118.1714
+    main_start: "2018-10-01"     # first full month in ACN-Data-Static
+  office_01:
+    site_group: office_01
+    label: "Office-01 (Silicon Valley, CA - assumed Mountain View)"
+    lat: 37.3861
+    lon: -122.0839
+    main_start: "2019-04-01"     # March 2019 has only 10 sessions (ramp-up)
+
+# Main experiment = pre-COVID window. Secondary experiment = full range with is_covid_period flag.
+experiments:
+  main:
+    end: "2020-02-29 23:00:00"
+  full:
+    end: "2020-11-30 23:00:00"
+  covid_start: "2020-03-01"
+
+weather:
+  enabled: false
+  provider: open-meteo
+  url: "https://archive-api.open-meteo.com/v1/archive"
+  hourly_vars: [temperature_2m, relative_humidity_2m, precipitation, cloud_cover, wind_speed_10m, shortwave_radiation]
+  start_date: "2018-04-24"
+  end_date: "2020-12-31"
+
+split:            # chronological, per region
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+daytime_hours: [7, 20]   # inclusive local hours for "daytime R2"
+
+feature_sets:
+  paper_baseline: [lags12]
+  calendar_lags12: [lags12, calendar]
+  calendar_lags: [lags12, calendar, extended]
+  full_waref: [lags12, calendar, extended, weather]
+  full_waref_weather_lag1: [lags12, calendar, extended, weather_lag1]
+
+# Grids (searched on the validation set, metric = RMSE)
+models:
+  linear: {}
+  lasso:
+    regParam: [0.001, 0.01, 0.1]
+  random_forest:
+    numTrees: [100, 200]
+    maxDepth: [5, 10, 15]
+  gbt:
+    maxIter: [50, 100]
+    maxDepth: [4, 6]
+    stepSize: [0.05, 0.1]
+target_transforms: [raw, log1p]

@@ -1,0 +1,16 @@
+region,step,description,status,n_features,MAE,RMSE,R2,WAPE,n,R2_daytime,dMAE,dRMSE,dR2
+caltech,paper_baseline,Base paper: past 12 h of demand,ok,12.0,8.8801,14.8097,0.7839,0.3514,1750.0,0.7146,,,
+caltech,calendar_lags12,"+ calendar (hour/dow/month cyclic, weekend, holiday)",ok,22.0,7.7384,13.2843,0.8261,0.3062,1750.0,0.7675,-1.1417,-1.5254,0.0422
+caltech,calendar_lags,"+ extended lags & rolling (t-24, t-48, t-168, rolling means, sessions)",ok,33.0,7.5767,12.8886,0.8363,0.2998,1750.0,0.7822,-0.1617,-0.3957,0.0102
+caltech,full_waref,+ weather at t (= full WAREF),skipped: weather data unavailable,,,,,,,,,,
+caltech,full_waref_weather_lag1,"WAREF with weather lagged 1 h (strict, no forecast)",skipped: weather data unavailable,,,,,,,,,,
+jpl,paper_baseline,Base paper: past 12 h of demand,ok,12.0,4.6937,8.1366,0.966,0.1626,1809.0,0.9615,,,
+jpl,calendar_lags12,"+ calendar (hour/dow/month cyclic, weekend, holiday)",ok,22.0,4.2332,7.4304,0.9717,0.1467,1809.0,0.9662,-0.4605,-0.7062,0.0057
+jpl,calendar_lags,"+ extended lags & rolling (t-24, t-48, t-168, rolling means, sessions)",ok,33.0,3.8914,6.8164,0.9762,0.1348,1809.0,0.9711,-0.3418,-0.614,0.0045
+jpl,full_waref,+ weather at t (= full WAREF),skipped: weather data unavailable,,,,,,,,,,
+jpl,full_waref_weather_lag1,"WAREF with weather lagged 1 h (strict, no forecast)",skipped: weather data unavailable,,,,,,,,,,
+office_01,paper_baseline,Base paper: past 12 h of demand,ok,12.0,1.0399,2.2225,0.8023,0.4393,1205.0,0.768,,,
+office_01,calendar_lags12,"+ calendar (hour/dow/month cyclic, weekend, holiday)",ok,22.0,0.9735,2.1512,0.8148,0.4113,1205.0,0.7818,-0.0664,-0.0713,0.0125
+office_01,calendar_lags,"+ extended lags & rolling (t-24, t-48, t-168, rolling means, sessions)",ok,33.0,0.9637,2.0774,0.8273,0.4071,1205.0,0.7969,-0.0098,-0.0738,0.0125
+office_01,full_waref,+ weather at t (= full WAREF),skipped: weather data unavailable,,,,,,,,,,
+office_01,full_waref_weather_lag1,"WAREF with weather lagged 1 h (strict, no forecast)",skipped: weather data unavailable,,,,,,,,,,

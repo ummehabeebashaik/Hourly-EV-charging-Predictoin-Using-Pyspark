@@ -1,0 +1,31 @@
+# Node dependencies
+node_modules/
+ev-dashboard/node_modules/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+.venv311/
+waref-backend/.venv/
+waref-backend/venv/
+waref-backend/.venv311/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+data/raw/
+data/interim/session_hour_max.parquet
+data/interim/repaired/
+artifacts/pipeline.log
+spark-warehouse/
+metastore_db/

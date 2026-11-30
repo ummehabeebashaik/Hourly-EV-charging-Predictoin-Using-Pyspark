@@ -1,0 +1,95 @@
+{
+  "caltech": {
+    "linear": {
+      "params": {},
+      "transform": "raw",
+      "val_rmse": 11.148324892059389
+    },
+    "lasso": {
+      "params": {
+        "regParam": 0.001
+      },
+      "transform": "raw",
+      "val_rmse": 11.148764380821675
+    },
+    "random_forest": {
+      "params": {
+        "numTrees": 200,
+        "maxDepth": 15
+      },
+      "transform": "raw",
+      "val_rmse": 10.271533376793252
+    },
+    "gbt": {
+      "params": {
+        "maxIter": 100,
+        "maxDepth": 4,
+        "stepSize": 0.05
+      },
+      "transform": "raw",
+      "val_rmse": 11.949963288433507
+    }
+  },
+  "jpl": {
+    "linear": {
+      "params": {},
+      "transform": "raw",
+      "val_rmse": 12.457907154039907
+    },
+    "lasso": {
+      "params": {
+        "regParam": 0.01
+      },
+      "transform": "raw",
+      "val_rmse": 12.453935974422793
+    },
+    "random_forest": {
+      "params": {
+        "numTrees": 200,
+        "maxDepth": 10
+      },
+      "transform": "raw",
+      "val_rmse": 8.290858096058486
+    },
+    "gbt": {
+      "params": {
+        "maxIter": 100,
+        "maxDepth": 4,
+        "stepSize": 0.05
+      },
+      "transform": "raw",
+      "val_rmse": 8.850459599965456
+    }
+  },
+  "office_01": {
+    "linear": {
+      "params": {},
+      "transform": "raw",
+      "val_rmse": 2.3990757980593616
+    },
+    "lasso": {
+      "params": {
+        "regParam": 0.001
+      },
+      "transform": "raw",
+      "val_rmse": 2.4006427652874223
+    },
+    "random_forest": {
+      "params": {
+        "numTrees": 200,
+        "maxDepth": 15
+      },
+      "transform": "raw",
+      "val_rmse": 2.3574055768727926
+    },
+    "gbt": {
+      "params": {
+        "maxIter": 50,
+        "maxDepth": 4,
+        "stepSize": 0.05
+      },
+      "transform": "raw",
+      "val_rmse": 2.5244571936187947
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Python 3.10 - 3.12 recommended for PySpark 3.5.3. Java 11 or 17 required for Spark (21 works).
+pyspark==3.5.3
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14
+requests>=2.31
+holidays>=0.40
+pyyaml>=6.0
+matplotlib>=3.7
+tzdata>=2024.1          # needed for timezones on Windows
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.5
+httpx>=0.26             # FastAPI TestClient
+pytest>=8.0

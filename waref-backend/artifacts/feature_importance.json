@@ -1,0 +1,1616 @@
+{
+  "caltech": {
+    "linear": [
+      {
+        "feature": "lag_1",
+        "importance": 0.29138
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.15205
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.0801
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.04136
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.04031
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.039
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.03627
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.03208
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.03206
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.03189
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.02679
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.02322
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.01774
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.01725
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.0172
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.01585
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.01466
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.01381
+      },
+      {
+        "feature": "hour",
+        "importance": 0.01294
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.01182
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00919
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.00808
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.00707
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.00616
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.00529
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.00348
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00301
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.00273
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00219
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00183
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.00122
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.00114
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.00084
+      }
+    ],
+    "lasso": [
+      {
+        "feature": "lag_1",
+        "importance": 0.31998
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.14972
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.08485
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.04366
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.04237
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.03818
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.03391
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.03381
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.02827
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.02436
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.02232
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.02178
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.01778
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.01677
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.01461
+      },
+      {
+        "feature": "hour",
+        "importance": 0.01378
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.01372
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.01248
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.01081
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.00955
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00864
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.00848
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.0067
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.0053
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.00359
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00315
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.00286
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00231
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00198
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.00159
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.0009
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.0009
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.00086
+      }
+    ],
+    "random_forest": [
+      {
+        "feature": "lag_1",
+        "importance": 0.30251
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.15767
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.11869
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.0673
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.04924
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.04611
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.04452
+      },
+      {
+        "feature": "hour",
+        "importance": 0.03834
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.02386
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.01688
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.01439
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.01216
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.00918
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.00848
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.00763
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.00761
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.00755
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.00705
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.00673
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.00501
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.00495
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.00487
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.00477
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.00449
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.00417
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00406
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00403
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.00352
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00341
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00331
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.00328
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.00307
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.00115
+      }
+    ],
+    "gbt": [
+      {
+        "feature": "lag_1",
+        "importance": 0.38195
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.06973
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.06277
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.05064
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.04329
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.03978
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.02879
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.02831
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.02208
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.02116
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.02072
+      },
+      {
+        "feature": "hour",
+        "importance": 0.01869
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.01796
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.01764
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.0162
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.01578
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.01553
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.0145
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.01358
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.01183
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.01058
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.01048
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.00931
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.00868
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.00848
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.00771
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.00698
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.00538
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00532
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.0052
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.00389
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.0037
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00338
+      }
+    ]
+  },
+  "jpl": {
+    "linear": [
+      {
+        "feature": "lag_1",
+        "importance": 0.28626
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.20919
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.09937
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.04026
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.03848
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.03805
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.03284
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.02627
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.02397
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.02347
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.02097
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.02073
+      },
+      {
+        "feature": "hour",
+        "importance": 0.01646
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.01478
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.01294
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.01218
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.01141
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.00828
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.00808
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.00802
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.00684
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.00647
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00596
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.00528
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.00501
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00492
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00391
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.00197
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00184
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.00169
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.00148
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.0014
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.00121
+      }
+    ],
+    "lasso": [
+      {
+        "feature": "lag_1",
+        "importance": 0.32605
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.20971
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.11044
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.03674
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.03667
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.02728
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.02664
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.02612
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.02526
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.02313
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.02304
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.01895
+      },
+      {
+        "feature": "hour",
+        "importance": 0.01773
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.01757
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.01153
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.00896
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.00866
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.00812
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.00741
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.0064
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.005
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00393
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.0026
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00204
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00178
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.00177
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.00157
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.00155
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00134
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.00104
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.00073
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.00019
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.0001
+      }
+    ],
+    "random_forest": [
+      {
+        "feature": "lag_1",
+        "importance": 0.30183
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.19179
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.09506
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.09244
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.05934
+      },
+      {
+        "feature": "hour",
+        "importance": 0.0507
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.03775
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.02228
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.02186
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.0165
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.01495
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.01443
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.01353
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.01144
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.01071
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.01067
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.00919
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00427
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.00391
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00256
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.00245
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.00204
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.00196
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.0015
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.00114
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.0011
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.00098
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.0009
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.00077
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.00077
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00058
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.0005
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.00011
+      }
+    ],
+    "gbt": [
+      {
+        "feature": "lag_1",
+        "importance": 0.55917
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.10767
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.07991
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.05132
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.0373
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.02362
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.02257
+      },
+      {
+        "feature": "hour",
+        "importance": 0.01791
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.00807
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00676
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.00625
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.00617
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.00615
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.00611
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.00586
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.00561
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.00519
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.00504
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.00495
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.00416
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.00416
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00405
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.00322
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.00319
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00291
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.00279
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.00255
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.00247
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.00205
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.00119
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00098
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.00052
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.00012
+      }
+    ]
+  },
+  "office_01": {
+    "linear": [
+      {
+        "feature": "lag_1",
+        "importance": 0.2818
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.11436
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.10004
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.0505
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.04412
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.03799
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.03233
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.03101
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.02906
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.02873
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.02867
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.02671
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.02327
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.02047
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.01822
+      },
+      {
+        "feature": "hour",
+        "importance": 0.01557
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.0144
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.01287
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.01226
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.01121
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.00941
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00932
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.00876
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.00808
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.00791
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.00697
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.00349
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00339
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00337
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.00195
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.00182
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00146
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.00048
+      }
+    ],
+    "lasso": [
+      {
+        "feature": "lag_1",
+        "importance": 0.32338
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.1098
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.10961
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.04844
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.03979
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.03434
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.03136
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.03126
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.031
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.03083
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.02889
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.02505
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.01794
+      },
+      {
+        "feature": "hour",
+        "importance": 0.01691
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.01554
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.01268
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.0121
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.01176
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.01154
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.01005
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.00995
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00964
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.00895
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.00751
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00348
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.00193
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00189
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.00186
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00141
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.00071
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.00039
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.0
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.0
+      }
+    ],
+    "random_forest": [
+      {
+        "feature": "lag_1",
+        "importance": 0.32481
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.13402
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.106
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.04988
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.04805
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.04529
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.04177
+      },
+      {
+        "feature": "hour",
+        "importance": 0.04036
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.02453
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.02194
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.01446
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.01376
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.01369
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.01342
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.0105
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.00996
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.0099
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.00935
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.00848
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.00739
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.00708
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.00707
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.00695
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.00676
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00584
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.00544
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.00512
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00244
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.00182
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.00132
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.00096
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.00089
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.00075
+      }
+    ],
+    "gbt": [
+      {
+        "feature": "lag_1",
+        "importance": 0.36779
+      },
+      {
+        "feature": "sess_lag_1",
+        "importance": 0.08715
+      },
+      {
+        "feature": "hour",
+        "importance": 0.05242
+      },
+      {
+        "feature": "lag_168",
+        "importance": 0.04045
+      },
+      {
+        "feature": "same_hour_7d_mean",
+        "importance": 0.03972
+      },
+      {
+        "feature": "lag_2",
+        "importance": 0.03633
+      },
+      {
+        "feature": "hour_sin",
+        "importance": 0.03044
+      },
+      {
+        "feature": "month_sin",
+        "importance": 0.03003
+      },
+      {
+        "feature": "lag_48",
+        "importance": 0.0298
+      },
+      {
+        "feature": "roll_mean_12",
+        "importance": 0.02488
+      },
+      {
+        "feature": "roll_std_24",
+        "importance": 0.02426
+      },
+      {
+        "feature": "roll_mean_24",
+        "importance": 0.02387
+      },
+      {
+        "feature": "lag_24",
+        "importance": 0.02283
+      },
+      {
+        "feature": "month_cos",
+        "importance": 0.02132
+      },
+      {
+        "feature": "sess_lag_24",
+        "importance": 0.02119
+      },
+      {
+        "feature": "roll_mean_3",
+        "importance": 0.01991
+      },
+      {
+        "feature": "hour_cos",
+        "importance": 0.01916
+      },
+      {
+        "feature": "lag_5",
+        "importance": 0.0175
+      },
+      {
+        "feature": "lag_7",
+        "importance": 0.01368
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.01244
+      },
+      {
+        "feature": "dow_sin",
+        "importance": 0.01143
+      },
+      {
+        "feature": "dow_cos",
+        "importance": 0.01089
+      },
+      {
+        "feature": "lag_6",
+        "importance": 0.01026
+      },
+      {
+        "feature": "lag_3",
+        "importance": 0.00924
+      },
+      {
+        "feature": "dow",
+        "importance": 0.00395
+      },
+      {
+        "feature": "lag_8",
+        "importance": 0.0036
+      },
+      {
+        "feature": "lag_9",
+        "importance": 0.00358
+      },
+      {
+        "feature": "lag_12",
+        "importance": 0.00355
+      },
+      {
+        "feature": "roll_mean_6",
+        "importance": 0.00321
+      },
+      {
+        "feature": "is_holiday",
+        "importance": 0.00202
+      },
+      {
+        "feature": "lag_11",
+        "importance": 0.00193
+      },
+      {
+        "feature": "lag_10",
+        "importance": 0.00116
+      },
+      {
+        "feature": "is_weekend",
+        "importance": 0.0
+      }
+    ]
+  }
+}
