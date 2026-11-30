@@ -51,7 +51,7 @@ def actual_vs_pred(preds: pd.DataFrame, best: dict[str, Any], fs: str, path: Pat
         end = start + pd.Timedelta(days=7)
         sel = lambda z: z[(z.hour_local >= start) & (z.hour_local < end)]  # noqa: E731
         ax.plot(sel(a).hour_local, sel(a).y, color="black", lw=1.4, label="actual")
-        ax.plot(sel(a).hour_local, sel(a).yhat, color="#2b6cb0", lw=1.2, label=f"{best[r]['model']} (WAREF)")
+        ax.plot(sel(a).hour_local, sel(a).yhat, color="#2b6cb0", lw=1.2, label=f"{best[r]['model']} (proposed)")
         ax.plot(sel(sn).hour_local, sel(sn).yhat, color="#dd6b20", lw=0.9, ls="--", label="seasonal naive (t-168)")
         ax.set_title(f"{r}: one test week", loc="left", fontsize=10)
         ax.set_ylabel("kWh / hour")
@@ -93,6 +93,72 @@ def residual_by_hour(preds: pd.DataFrame, best: dict[str, Any], fs: str, path: P
     plt.close(fig)
 
 
+# ---------------------------------------------------------------------------------------------
+# Extra report figures
+# ---------------------------------------------------------------------------------------------
+REGION_LABEL = {"caltech": "Caltech", "jpl": "JPL", "office_01": "Office-01"}
+REGION_COLOR = {"caltech": "#2a78d6", "jpl": "#eb6834", "office_01": "#1baf7a"}
+MODEL_NAME = {"persistence": "Persistence (t-1)", "seasonal_naive_24h": "Seasonal naive (t-24)",
+              "seasonal_naive_168h": "Seasonal naive (t-168)", "historical_avg_12h": "Historical avg. 12 h",
+              "linear": "Linear regression", "lasso": "LASSO", "random_forest": "Random Forest", "gbt": "GBT"}
+
+
+def model_comparison(results: pd.DataFrame, best: dict[str, Any], fs: str, path: Path) -> None:
+    """Report Fig. 3: test R2 of the 4 naive baselines and 4 ML models, one panel per region."""
+    order = list(MODEL_NAME)
+    regions = list(best)
+    fig, axes = plt.subplots(1, len(regions), figsize=(10, 3.4), sharey=True)
+    for ax, r in zip(np.atleast_1d(axes), regions):
+        d = results[(results.experiment == "main") & (results.region == r) &
+                    (results.feature_set.isin([fs, "baseline"]))].set_index("model").loc[order]
+        colors = ["#b4b2a9" if m in order[:4] else ("#0d366b" if m == best[r]["model"] else "#86b6ef")
+                  for m in order]
+        ax.barh(range(len(order)), d["R2"].clip(lower=-0.25), color=colors, height=0.7)
+        for i, v in enumerate(d["R2"]):
+            ax.text(max(v, 0) + 0.02 if v > -0.25 else 0.02, i, f"{v:.3f}", va="center", fontsize=7)
+        ax.set_yticks(range(len(order)), [MODEL_NAME[m] for m in order])
+        ax.invert_yaxis()
+        ax.axvline(0, color="black", lw=0.8)
+        ax.set_xlim(-0.3, 1.15)
+        ax.set_title(REGION_LABEL.get(r, r), loc="left", fontsize=10)
+        ax.set_xlabel("test R²")
+        ax.grid(axis="x", alpha=0.3)
+    fig.text(0.5, -0.03, "grey = naive baselines, light blue = ML models, dark blue = model selected on "
+             "validation (bars clipped at -0.25)", ha="center", fontsize=8)
+    fig.tight_layout()
+    fig.savefig(path, dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
+def ablation_plot(ablation_csv: Path, path: Path) -> None:
+    """Report Fig. 5: effect of each feature group on test R2 (left) and on MAE relative to 12-lag input (right)."""
+    ab = pd.read_csv(ablation_csv)
+    ab = ab[ab["status"] == "ok"]
+    steps = ["paper_baseline", "calendar_lags12", "calendar_lags"]
+    labels = ["12-lag input\n(lags only)", "+ calendar\nfeatures", "+ extended lags\n& rolling (proposed)"]
+    fig, axes = plt.subplots(1, 2, figsize=(9, 3.2))
+    for r in ab["region"].unique():
+        x = ab[ab.region == r].set_index("step").loc[steps]
+        c = REGION_COLOR.get(r)
+        axes[0].plot(range(3), x["R2"], marker="o", ms=6, lw=2, color=c, label=REGION_LABEL.get(r, r))
+        axes[1].plot(range(3), x["MAE"] / x["MAE"].iloc[0] * 100, marker="o", ms=6, lw=2, color=c,
+                     label=REGION_LABEL.get(r, r))
+        axes[0].annotate(f"{x['R2'].iloc[-1]:.3f}", (2, x["R2"].iloc[-1]), xytext=(6, 0),
+                         textcoords="offset points", va="center", fontsize=8)
+        axes[1].annotate(f"{x['MAE'].iloc[-1] / x['MAE'].iloc[0] * 100:.0f}%",
+                         (2, x["MAE"].iloc[-1] / x["MAE"].iloc[0] * 100), xytext=(6, 0),
+                         textcoords="offset points", va="center", fontsize=8)
+    for ax, t in zip(axes, ["Test R²", "Test MAE (% of 12-lag input)"]):
+        ax.set_xticks(range(3), labels, fontsize=8)
+        ax.set_title(t, loc="left", fontsize=10)
+        ax.set_xlim(-0.2, 2.5)
+        ax.grid(alpha=0.3)
+    axes[0].legend(fontsize=8, frameon=False)
+    fig.tight_layout()
+    fig.savefig(path, dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
 def make_all(results, preds, importances, metrics, cfg, outdir: Path) -> None:
     outdir.mkdir(parents=True, exist_ok=True)
     fs = metrics["main"]["feature_set"]
@@ -101,4 +167,32 @@ def make_all(results, preds, importances, metrics, cfg, outdir: Path) -> None:
     actual_vs_pred(preds, best, fs, outdir / "actual_vs_predicted_week.png")
     importance_plot(importances, best, outdir / "feature_importance.png")
     residual_by_hour(preds, best, fs, outdir / "residual_by_hour.png")
+    # --- new report figures ---
+    model_comparison(results, best, fs, outdir / "model_comparison_r2.png")
+    abl = outdir.parent / "ablation_table.csv"
+    if abl.exists():
+        ablation_plot(abl, outdir / "ablation_effect.png")
+    else:
+        log.warning("ablation_table.csv not found - skipped ablation_effect.png")
     log.info("Saved plots to %s", outdir)
+
+
+if __name__ == "__main__":
+    # Regenerate every figure from the saved artifacts (no Spark, takes a few seconds):
+    #   python -m src.experiments.plots
+    import json
+    import yaml
+
+    logging.basicConfig(level=logging.INFO)
+    art = Path("artifacts")
+    cfg = yaml.safe_load(open("config/config.yaml", encoding="utf-8"))
+    make_all(pd.read_csv(art / "results_table.csv"),
+             pd.read_parquet(art / "predictions.parquet"),
+             json.load(open(art / "feature_importance.json", encoding="utf-8")),
+             json.load(open(art / "metrics.json", encoding="utf-8")),
+             cfg, art / "plots")
+    hp = Path(cfg["paths"]["processed"]) / "hourly_demand.parquet"
+    if hp.exists():  # Fig. 2 (daily energy per region) is drawn by clean.daily_plot
+        from src.processing.clean import daily_plot
+        daily_plot(pd.read_parquet(hp), cfg, art / "plots" / "daily_demand.png")
+    print("Figures written to", art / "plots")
